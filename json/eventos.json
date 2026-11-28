@@ -8,6 +8,7 @@
       "dataISO": "2026-10-15",
       "horario": "19h",
       "local": "Online",
+      "imagem": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80",
       "descricao": "Conferência sobre acessibilidade, tecnologia e inclusão no ambiente digital.",
       "recursosAcessibilidade": [
         "Intérprete Libras",
@@ -22,6 +23,7 @@
       "dataISO": "2026-10-22",
       "horario": "14h",
       "local": "Centro Cultural",
+      "imagem": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=80",
       "descricao": "Atividade introdutória para conhecer expressões e fundamentos da Língua Brasileira de Sinais.",
       "recursosAcessibilidade": [
         "Intérprete Libras"
@@ -35,6 +37,7 @@
       "dataISO": "2026-11-05",
       "horario": "18h30",
       "local": "Teatro Municipal",
+      "imagem": "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&w=800&q=80",
       "descricao": "Apresentações de teatro com recursos de acessibilidade para ampliar a participação do público.",
       "recursosAcessibilidade": [
         "Intérprete Libras",
@@ -49,8 +52,129 @@
       "dataISO": "2026-11-12",
       "horario": "11h",
       "local": "Espaço Co-working",
+      "imagem": "https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&w=800&q=80",
       "descricao": "Encontro de networking e troca de experiências entre profissionais e interessados em tecnologia.",
       "recursosAcessibilidade": [
+        "Legendas (CART)"
+      ]
+    },
+    {
+      "id": 5,
+      "titulo": "Mostra de Cinema com Audiodescrição",
+      "categoria": "Cultura",
+      "data": "18/Nov",
+      "dataISO": "2026-11-18",
+      "horario": "20h",
+      "local": "Cine Arte",
+      "imagem": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=80",
+      "descricao": "Exibição especial de curtas nacionais com trilha de audiodescrição e legendas descritivas.",
+      "recursosAcessibilidade": [
+        "Audiodescrição",
+        "Legendas (CART)"
+      ]
+    },
+    {
+      "id": 6,
+      "titulo": "Hackathon Soluções Inclusivas",
+      "categoria": "Tecnologia",
+      "data": "25/Nov",
+      "dataISO": "2026-11-25",
+      "horario": "09h",
+      "local": "Campus Universitário",
+      "imagem": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80",
+      "descricao": "Maratona de desenvolvimento focada em aplicativos e ferramentas de acessibilidade urbana.",
+      "recursosAcessibilidade": [
+        "Intérprete Libras",
+        "Legendas (CART)",
+        "Audiodescrição"
+      ]
+    },
+    {
+      "id": 7,
+      "titulo": "Seminário Educação Bilíngue para Surdos",
+      "categoria": "Educação",
+      "data": "02/Dez",
+      "dataISO": "2026-12-02",
+      "horario": "15h",
+      "local": "Auditório Central",
+      "imagem": "https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=800&q=80",
+      "descricao": "Debates sobre metodologias inclusivas, formação docente e materiais didáticos em Libras.",
+      "recursosAcessibilidade": [
+        "Intérprete Libras"
+      ]
+    },
+    {
+      "id": 8,
+      "titulo": "Feira de Empregabilidade e Inclusão",
+      "categoria": "Networking",
+      "data": "08/Dez",
+      "dataISO": "2026-12-08",
+      "horario": "10h",
+      "local": "Centro de Convenções",
+      "imagem": "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80",
+      "descricao": "Conexão direta entre empresas inclusivas e profissionais com deficiência em busca de oportunidades.",
+      "recursosAcessibilidade": [
+        "Intérprete Libras",
+        "Audiodescrição"
+      ]
+    },
+    {
+      "id": 9,
+      "titulo": "Oficina de Design Universal na Web",
+      "categoria": "Tecnologia",
+      "data": "14/Dez",
+      "dataISO": "2026-12-14",
+      "horario": "19h30",
+      "local": "Online",
+      "imagem": "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80",
+      "descricao": "Boas práticas de contraste, leitores de tela e navegação acessível conforme as diretrizes WCAG.",
+      "recursosAcessibilidade": [
+        "Legendas (CART)",
+        "Audiodescrição"
+      ]
+    },
+    {
+      "id": 10,
+      "titulo": "Sarau Poético em Libras e Voz",
+      "categoria": "Cultura",
+      "data": "19/Dez",
+      "dataISO": "2026-12-19",
+      "horario": "17h",
+      "local": "Praça das Artes",
+      "imagem": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=80",
+      "descricao": "Encontro artístico aberto com poesia sinalizada, música e interpretação simultânea.",
+      "recursosAcessibilidade": [
+        "Intérprete Libras",
+        "Audiodescrição"
+      ]
+    },
+    {
+      "id": 11,
+      "titulo": "Curso Rápido de Audiodescrição",
+      "categoria": "Educação",
+      "data": "10/Jan",
+      "dataISO": "2027-01-10",
+      "horario": "14h",
+      "local": "Biblioteca Pública",
+      "imagem": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80",
+      "descricao": "Introdução prática à elaboração de roteiros de audiodescrição para eventos e redes sociais.",
+      "recursosAcessibilidade": [
+        "Audiodescrição",
+        "Legendas (CART)"
+      ]
+    },
+    {
+      "id": 12,
+      "titulo": "Café com Comunidade: Inovação Social",
+      "categoria": "Networking",
+      "data": "20/Jan",
+      "dataISO": "2027-01-20",
+      "horario": "09h30",
+      "local": "Hub de Inovação",
+      "imagem": "https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=800&q=80",
+      "descricao": "Roda de conversa informal para troca de ideias sobre projetos de impacto e acessibilidade.",
+      "recursosAcessibilidade": [
+        "Intérprete Libras",
         "Legendas (CART)"
       ]
     }
