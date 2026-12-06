@@ -32,6 +32,20 @@
     <h2 style="color: #ffffff;" class="ms-5 ps-4 m-0">SIGNALS</h2>
     </div>
   </div>
+
+   <div class="dropdown position-absolute top-50 translate-middle-y" style="right: 300px;">
+    <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" 
+    style="background-color:rgb(6, 18, 103)">
+    <ul class="dropdown-menu">
+      <li><a class="dropdown-item" href="#">Eventos</a></li>
+      <li><a class="dropdown-item" href="#">Notícias</a></li>
+      <li><hr class="dropdown-divider"></li>
+    </ul>
+    </button>
+  </div>
+
+  <input type="text" placeholder="Pesquisar..." class="form-control me-2 position-absolute top-50 
+  translate-middle-y" style="right: 60px; width: 230px;">
   <nav  class="navbar navbar-dark position-absolute top-0 end-0 m-2" >
   <div class="container-fluid p-0">
     <button class="navbar-toggler" 
@@ -82,16 +96,8 @@
     </div>
   </div>
 </nav>
-  <div class="dropdown position-absolute top-50 translate-middle-y" style="right: 260px;">
-    <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" 
-    style="background-color:rgb(6, 18, 103)">
-    </button>
-    <ul class="dropdown-menu">
-      <li><a class="dropdown-item" href="#">Eventos</a></li>
-      <li><a class="dropdown-item" href="#">Notícias</a></li>
-      <li><hr class="dropdown-divider"></li>
-    </ul>
-  </div>
+ 
+
 </header>
   <main class="flex-grow-1 container my-4">
    <nav class="d-flex justify-content-center align-items-center gap-4 py-3">
@@ -174,14 +180,35 @@
       <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
         <div class="carousel-inner">
           <div class="carousel-item active">
-            <img src="../img/evento1.jpg" class="d-block w-100" alt="Primeira imagem de eventos">
+            <a href="https://www.otempo.com.br/entretenimento/2026/7/3/ii-festival-mineiro-de-arte-surda-reune-teatro-slam-e-debates-no-ccbb-bh">
+            <img src="../img/evento1.jpg" class="d-block w-100" alt="Primeira imagem de eventos" style=" border-radius: 20px;">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Cena do espetáculo 'Corpo Preto Surdo: Nós Estamos Aqui', do
+                II Festival Mineiro de Arte Surda.
+                Foto: Pablo Bernardes/Divulgação
+              </h5>
+            </div>
+            </a>
           </div>
           <div class="carousel-item">
-            <img src="../img/evento2.jpg" class="d-block w-100" alt="Segunda imagem de eventos">
+           <a href="https://www.mostralais.com.br">
+            <img src="../img/evento2.jpg" class="d-block w-100" alt="Segunda imagem de eventos" style=" border-radius: 20px;">
+             <div class="carousel-caption d-none d-md-block">
+              <h5>
+              Foto: Documentário “O Marco que Querem nos Impor”, um dos curtas disponíveis 
+              na programação de dezembro da mostra LAIS no Cine Santa Tereza
+              </h5>
+             </div>
+            </a>
           </div>
           <div class="carousel-item">
-            <img src="../img/evento3.jpeg" class="d-block w-100" alt="Terceira imagem de eventos">
+          <a href="">
+            <img src="../img/evento3.jpeg" class="d-block w-100" alt="Terceira imagem de eventos" style=" border-radius: 20px;">
+          <div class="carousel-caption d-none d-md-block">
+
+             </div>
           </div>
+          </a>
         </div>
         <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
           <span class="carousel-control-prev-icon" aria-hidden="true"></span>
@@ -264,20 +291,19 @@ color: white;"
       <polyline points = "18 15 12 9 6 15"></polyline>
     </svg> 
     </button>
-    <script src="paginicial.js">
-      document.addEventListener('DOMContentLoaded', () => {
-  const backToTopBtn = document.getElementById('backToTopBtn');
-
-  if (backToTopBtn) {
-    backToTopBtn.addEventListener('click', (e) => {
-      e.preventDefault();
-      window.scrollTo({
-        top: 0,
-        behavior: 'smooth'
-      });
-    });
-  }
-});
-    </script>
+    <div vw class="enabled">
+  <div vw-access-button class="active"></div>
+  <div vw-plugin-wrapper>
+    <div class="vw-plugin-top-wrapper"></div>
+  </div>
+</div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+  new window.VLibras.Widget('https://vlibras.gov.br/app');
+</script>
+    <script src="paginicial.js"></script>
+      <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
 </body>
 </html>
+
+<div class="fade-subindo"></div>
