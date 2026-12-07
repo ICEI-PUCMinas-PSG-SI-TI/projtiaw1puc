@@ -2,16 +2,27 @@
     box-sizing: border-box;
 }
 
+:root {
+    --azul-escuro: rgb(6, 18, 103);
+    --azul: #2563a8;
+    --azul-claro: #78a9d9;
+    --borda: #9aa8bd;
+    --cinza-mapa: #e5e3df;
+}
+
 body {
-    max-width: 1200px;
-    margin: 20px auto;
-    padding: 20px;
+    width: 100%;
+    max-width: none;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
     color: #222;
     font-family: Arial, sans-serif;
 }
 
 header {
-    padding-bottom: 20px;
+    flex-shrink: 0;
     border-bottom: 1px solid #ccc;
 }
 
@@ -20,9 +31,21 @@ header {
 }
 
 .mapas-principal {
-    flex: 1;
+    flex: 1 1 auto;
     display: flex;
-    min-height: 540px;
+    min-height: 480px;
+}
+
+.mapas-oculto {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
 }
 
 .mapas-lateral {
@@ -281,6 +304,7 @@ header {
 }
 
 .mapas-rodape {
+    flex-shrink: 0;
     padding: 10px 24px;
     color: white;
     font-size: 1.1rem;
@@ -289,7 +313,42 @@ header {
 }
 
 @media (max-width: 800px) {
+    body {
+        display: block;
+    }
+
     .mapas-principal {
         flex-direction: column;
+        min-height: 0;
+    }
+
+    .mapas-lateral {
+        width: 100%;
+        max-height: 320px;
+        border-right: 0;
+        border-bottom: 2px solid var(--borda);
+    }
+
+    .mapas-area {
+        min-height: 420px;
+    }
+
+    .mapas-controles {
+        right: 14px;
+    }
+
+    .mapas-ajuda {
+        right: 14px;
+    }
+
+    #ajuda {
+        right: 64px;
+        max-width: calc(100% - 78px);
+    }
+
+    #detalhes {
+        left: 10px;
+        bottom: 10px;
+        max-width: calc(100% - 20px);
     }
 }
