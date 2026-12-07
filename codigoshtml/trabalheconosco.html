@@ -1,87 +1,279 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="../codigoscss/estilotconosco.css">
-    <script src="../codigosjavascript/trabalheconosco.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trabalhe conosco - SIGNALS</title>
+  <link rel="icon" type="image/png" href="../img/Logomarca.png">
+  <link rel="stylesheet" href="../codigoscss/estilopinicial.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <style>
+    .bg-signals {
+      background-color: rgb(6, 18, 103);
+    }
+    .btn-signals {
+      background-color: rgb(6, 18, 103);
+      color: #ffffff;
+      border-color: rgb(6, 18, 103);
+    }
+    .btn-signals:hover,
+    .btn-signals:focus {
+      background-color: rgb(3, 11, 71);
+      color: #ffffff;
+      border-color: rgb(3, 11, 71);
+    }
+    .rodape-link:hover {
+      color: #9ec5fe !important;
+    }
+  </style>
 </head>
-<body>
-    <header>
-        <div class="logo">
-            <h1>SIGNALS</h1>
+<body class="d-flex flex-column min-vh-100 bg-light">
+  <header class="navbar navbar-dark bg-signals py-2 px-3 shadow-sm">
+    <div class="container-fluid d-flex justify-content-between align-items-center">
+      <a class="navbar-brand d-flex align-items-center gap-2 m-0" href="#">
+        <img src="../img/Logomarca.png" alt="Logo Signals" width="42" height="50" class="d-inline-block">
+        <span class="fw-bold fs-4">SIGNALS</span>
+      </a>
+      <div class="d-flex align-items-center gap-2">
+        <div class="dropdown">
+          <button class="btn btn-outline-light dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Explorar
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="#">Eventos</a></li>
+            <li><a class="dropdown-item" href="#">Notícias</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Casos de sucesso</a></li>
+          </ul>
         </div>
-
-        <div class="header-right">
-            <input type="text" id="pesquisa" placeholder="Pesquise algo...">
-            <button id="menu-btn">☰</button>
-        </div>
-    </header>
-
-    <nav>
-        <a href="#">Sobre Nós</a>
-        <a href="#">Eventos</a>
-        <a href="#">Serviços</a>
-        <a href="#">Produtos</a>
-        <a href="#">Mapas</a>
-        <a href="#" class="ativo">Trabalhe Conosco</a>
-    </nav>
-
-    <main>
-
-        <aside class="home">
-            <button onclick="voltarInicio()">
-                 Voltar ao início
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-label="Abrir menu de navegação">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+    </div>
+    <div class="offcanvas offcanvas-end text-bg-dark bg-signals" tabindex="-1" id="offcanvasDarkNavbar" aria-labelledby="offcanvasDarkNavbarLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">Menu de navegação</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Fechar"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Página inicial</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Trabalhe conosco</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Mais opções...
+            </a>
+            <ul class="dropdown-menu dropdown-menu-dark">
+              <li><a class="dropdown-item" href="#">Dúvidas sobre serviços</a></li>
+              <li><a class="dropdown-item" href="#">Dúvidas sobre eventos</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#">Casos de sucesso</a></li>
+            </ul>
+          </li>
+        </ul>
+        <form class="d-flex mt-3" role="search" onsubmit="return false;">
+          <input class="form-control me-2" type="search" placeholder="Pesquise algo aqui" aria-label="Pesquisar">
+          <button class="btn btn-light text-dark fw-semibold" type="submit">Pesquisar</button>
+        </form>
+      </div>
+    </div>
+  </header>
+  <main id="topo" class="container my-4 my-md-5 flex-grow-1">
+    <div class="mb-3">
+      <a href="#topo" class="btn btn-outline-secondary btn-sm">
+        <i class="bi bi-arrow-up"></i> Voltar ao início
+      </a>
+    </div>
+    <section class="row g-4 align-items-start">
+      <div class="col-12 col-lg-7">
+        <div class="card border-0 shadow-sm p-4">
+          <h2 class="mb-3 fw-bold" style="color: rgb(6, 18, 103);">Trabalhe conosco</h2>
+          <p class="text-secondary fs-6 mb-4">
+            Junte-se a nós na construção de um futuro mais inclusivo, onde a informação e a participação cultural estejam ao alcance de todos!
+          </p>
+          <div class="d-flex flex-wrap gap-2 mb-4">
+            <button class="btn btn-signals" type="button" data-bs-toggle="collapse" data-bs-target="#secaoVagas" aria-expanded="false" aria-controls="secaoVagas">
+              Conferir vagas
             </button>
-        </aside>
-
-        <section class="conteudo">
-
-            <div class="texto">
-                <h2>Trabalhe conosco</h2>
-
-                <p>
-                    Junte-se a nós na construção de um futuro mais inclusivo,
-                    onde a informação e a participação cultural estejam ao
-                    alcance de todos!
-                </p>
-
-                <div class="botoes">
-                    <button onclick="mostrarVagas()">
-                        Conferir vagas
-                    </button>
-
-                    <button onclick="candidatar()">
-                        Candidate-se
-                    </button>
-
-                    <button onclick="abrirFAQ()">
-                        Dúvidas? FAQ
-                    </button>
+            <button class="btn btn-outline-primary" type="button" data-bs-toggle="modal" data-bs-target="#modalCandidatura">
+              Candidate-se
+            </button>
+            <button class="btn btn-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#secaoFaq" aria-expanded="false" aria-controls="secaoFaq">
+              Dúvidas? FAQ
+            </button>
+          </div>
+          <div class="collapse mb-3" id="secaoVagas">
+            <div class="card card-body bg-light border">
+              <h5 class="card-title fw-bold mb-3" style="color: rgb(6, 18, 103);">Vagas Disponíveis</h5>
+              <div class="d-flex flex-column gap-2">
+                <div class="bg-white border rounded p-3 d-flex justify-content-between align-items-center flex-wrap gap-2">
+                  <div>
+                    <div class="fw-bold">Intérprete de Libras</div>
+                    <small class="text-muted">Atuação híbrida • Mediação e acessibilidade cultural</small>
+                  </div>
+                  <button type="button" class="btn btn-sm btn-signals" data-bs-toggle="modal" data-bs-target="#modalCandidatura">
+                    Candidatar-se
+                  </button>
                 </div>
-
-                <div id="resultado"></div>
+                <div class="bg-white border rounded p-3 d-flex justify-content-between align-items-center flex-wrap gap-2">
+                  <div>
+                    <div class="fw-bold">Aux. Administrativo</div>
+                    <small class="text-muted">Presencial • Organização de rotinas e suporte à equipe</small>
+                  </div>
+                  <button type="button" class="btn btn-sm btn-signals" data-bs-toggle="modal" data-bs-target="#modalCandidatura">
+                    Candidatar-se
+                  </button>
+                </div>
+                <div class="bg-white border rounded p-3 d-flex justify-content-between align-items-center flex-wrap gap-2">
+                  <div>
+                    <div class="fw-bold">Designer UX/UI</div>
+                    <small class="text-muted">Remoto • Interfaces acessíveis e centradas no usuário</small>
+                  </div>
+                  <button type="button" class="btn btn-sm btn-signals" data-bs-toggle="modal" data-bs-target="#modalCandidatura">
+                    Candidatar-se
+                  </button>
+                </div>
+              </div>
             </div>
-
-            <div class="galeria">
-                <div class="item">1</div>
-                <div class="item">2</div>
-                <div class="item">3</div>
-                <div class="item">4</div>
-                <div class="item">5</div>
-                <div class="item">6</div>
-                <div class="item">7</div>
-                <div class="item">8</div>
-                <div class="item">9</div>
+          </div>
+          <div class="collapse" id="secaoFaq">
+            <div class="card card-body bg-light border">
+              <h5 class="card-title fw-bold mb-3" style="color: rgb(6, 18, 103);">Perguntas Frequentes</h5>
+              <div class="accordion" id="accordionFaq">
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqResposta1" aria-expanded="true" aria-controls="faqResposta1">
+                      Como me candidatar?
+                    </button>
+                  </h2>
+                  <div id="faqResposta1" class="accordion-collapse collapse show" data-bs-parent="#accordionFaq">
+                    <div class="accordion-body">
+                      Acesse a página Trabalhe Conosco, confira as vagas disponíveis e clique em <strong>Candidate-se</strong> para preencher seus dados.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqResposta2" aria-expanded="false" aria-controls="faqResposta2">
+                      Como acompanhar minha candidatura?
+                    </button>
+                  </h2>
+                  <div id="faqResposta2" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
+                    <div class="accordion-body">
+                      Entre na sua conta e consulte o menu <strong>Minhas Candidaturas</strong> para acompanhar o andamento do processo.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqResposta3" aria-expanded="false" aria-controls="faqResposta3">
+                      Como entrar em contato com o RH?
+                    </button>
+                  </h2>
+                  <div id="faqResposta3" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
+                    <div class="accordion-body">
+                      Você pode falar com nossa equipe pelo e-mail <strong>signals@gmail.com.br</strong> ou pelo telefone <strong>(31) 90000-0000</strong>.
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
-
-        </section>
-
-    </main>
-
-    <footer>
-        © 2026 SIGNALS. Todos os direitos reservados.
-    </footer>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-lg-5">
+        <div class="card border-0 shadow-sm overflow-hidden">
+          <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="https://media.istockphoto.com/id/2063799507/pt/foto/business-portrait-and-black-man-in-city-outdoor-for-career-or-job-of-businessman-face.webp?a=1&b=1&s=612x612&w=0&k=20&c=YySWlEIrJh2yezevKmDeoTTDaIM8y0ZVlipgcEgPYfw=" class="d-block w-100 p-4" style="height: 280px; object-fit: contain;" alt="Equipe e inclusão cultural SIGNALS">
+              </div>
+              <div class="carousel-item">
+                <img src="https://media.istockphoto.com/id/2186986083/pt/foto/business-man-portrait-and-laptop-in-meeting-with-website-research-proposal-and-planning-at.webp?a=1&b=1&s=612x612&w=0&k=20&c=eXN3XJ5Yx3X8sFLsW3vgrSvR_2vUAf66ztbWcgTG_X8=" class="d-block w-100 p-4" style="height: 280px; object-fit: contain;" alt="Acessibilidade em eventos SIGNALS">
+              </div>
+              <div class="carousel-item">
+                <img src="https://media.istockphoto.com/id/2279756867/pt/foto/marketing-portrait-or-woman-in-office-with-smile-pride-or-job-goals-in-advertisement-agency.webp?a=1&b=1&s=612x612&w=0&k=20&c=jwSKGMISTA4XIzrIMCZtrxyuOaaJ2tzg79Qu36lwic8=" class="d-block w-100 p-4" style="height: 280px; object-fit: contain;" alt="Comunicação inclusiva SIGNALS">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon bg-dark rounded-circle p-2" aria-hidden="true"></span>
+              <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+              <span class="carousel-control-next-icon bg-dark rounded-circle p-2" aria-hidden="true"></span>
+              <span class="visually-hidden">Próximo</span>
+            </button>
+          </div>
+          <div class="card-body border-top bg-white">
+            <h6 class="card-title fw-bold mb-1" style="color: rgb(6, 18, 103);">Cultura inclusiva</h6>
+            <p class="card-text small text-muted mb-0">
+              Valorizamos diversidade, acessibilidade comunicacional e colaboração em cada projeto.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div class="modal fade" id="modalCandidatura" tabindex="-1" aria-labelledby="modalCandidaturaLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-signals text-white">
+          <h5 class="modal-title" id="modalCandidaturaLabel">Candidate-se</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body">
+          <form onsubmit="event.preventDefault(); document.getElementById('avisoCandidatura').classList.remove('d-none');">
+            <div class="mb-3">
+              <label for="nomeInput" class="form-label fw-semibold">Nome completo</label>
+              <input type="text" class="form-control" id="nomeInput" placeholder="Digite seu nome" required>
+            </div>
+            <div class="mb-3">
+              <label for="emailInput" class="form-label fw-semibold">E-mail</label>
+              <input type="email" class="form-control" id="emailInput" placeholder="seuemail@exemplo.com" required>
+            </div>
+            <div class="mb-3">
+              <label for="vagaSelect" class="form-label fw-semibold">Vaga de interesse</label>
+              <select class="form-select" id="vagaSelect">
+                <option value="Intérprete de Libras">Intérprete de Libras</option>
+                <option value="Aux. Administrativo">Aux. Administrativo</option>
+                <option value="Designer UX/UI">Designer UX/UI</option>
+              </select>
+            </div>
+            <div id="avisoCandidatura" class="alert alert-success d-none" role="alert">
+              Candidatura enviada com sucesso! Entraremos em contato em breve.
+            </div>
+            <div class="d-grid">
+              <button type="submit" class="btn btn-signals">Enviar candidatura</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer class="bg-signals text-white text-center py-4 mt-auto">
+    <div class="container">
+      <img src="../img/Logomarca.png" alt="Logo Signals" width="90" height="90" class="mb-3">
+      <p class="mb-1 rodape-link">Dúvidas? Entre em contato conosco pelo e-mail: <strong>signals@gmail.com.br</strong></p>
+      <p class="mb-1 rodape-link">Ou pelo número: <strong>(31) 90000-0000</strong></p>
+      <p class="mb-0 small rodape-link">© 2026 SIGNALS. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+<div vw class="enabled">
+  <div vw-access-button class="active"></div>
+  <div vw-plugin-wrapper>
+    <div class="vw-plugin-top-wrapper"></div>
+  </div>
+</div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+  new window.VLibras.Widget('https://vlibras.gov.br/app');
+</script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
