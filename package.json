@@ -1,5 +1,11 @@
 {
+  "scripts": {
+    "mapa": "json-server --watch json/mapas.json --port 3000"
+  },
   "dependencies": {
     "bootstrap": "^6.0.0-alpha.1"
+  },
+  "devDependencies": {
+    "json-server": "^0.17.4"
   }
 }

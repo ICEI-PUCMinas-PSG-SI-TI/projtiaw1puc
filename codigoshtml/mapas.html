@@ -3,35 +3,154 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Mapa cultural</title>
+    <title>Mapa cultural | SIGNALS</title>
+    <link rel="icon" type="image/png" href="../img/Logomarca.png">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+
+    <link rel="stylesheet" href="../codigoscss/estilopinicial.css">
     <link rel="stylesheet" href="../codigoscss/estilomapas.css">
-    <script src="../codigosjavascript/mapas.js" defer></script>
 </head>
-<body>
-    <header>
-        <h1>SIGNALS — Mapa cultural</h1>
-        <p>Encontre espaços culturais em Belo Horizonte.</p>
-    </header>
+<body class="d-flex flex-column min-vh-100">
+<header class="cabecalho position-relative p-3" style="height: 80px;">
+  <div class="tituloprincipal">
+   <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="paginainicial.html">
+  <img
+    src="../img/Logomarca.png"
+    alt="Logo Signals"
+    width="50"
+    height="60"
+    class="position-absolute start-0 top-50 translate-middle-y ms-3 imagemcabec d-inline-block"
+  >
+</a>
+    </div>
+    <div class ="tituloprincipal">
+    <h2 style="color: #ffffff;" class="ms-5 ps-4 m-0">SIGNALS</h2>
+    </div>
+  </div>
 
-    <main>
-        <label for="pesquisa">Pesquisar local</label>
-        <input id="pesquisa" type="search" placeholder="Digite o nome de um local">
+   <div class="dropdown position-absolute top-50 translate-middle-y" style="right: 300px;">
+    <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false"
+    style="background-color:rgb(6, 18, 103)">
+    <ul class="dropdown-menu">
+      <li><a class="dropdown-item" href="eventos.html">Eventos</a></li>
+      <li><a class="dropdown-item" href="servicos.html">Serviços</a></li>
+      <li><hr class="dropdown-divider"></li>
+    </ul>
+    </button>
+  </div>
 
-        <p id="mensagem" role="status">Carregando locais...</p>
+  <input type="text" placeholder="Pesquisar..." class="form-control me-2 position-absolute top-50
+  translate-middle-y" style="right: 60px; width: 230px;">
+  <nav class="navbar navbar-dark position-absolute top-0 end-0 m-2">
+  <div class="container-fluid p-0">
+    <button class="navbar-toggler"
+    type="button" data-bs-toggle="offcanvas"
+    data-bs-target="#offcanvasDarkNavbar"
+    aria-controls="offcanvasDarkNavbar"
+    aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="offcanvas offcanvas-end text-bg-dark"
+    tabindex="-1"
+    id="offcanvasDarkNavbar"
+    aria-labelledby="offcanvasDarkNavbarLabel"
+    style="background-color: rgb(6, 18, 103);"
+       >
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">Menu de navegação</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <li class="nav-item">
+            <a class="nav-link" href="paginainicial.html">Página inicial</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="sobrenos.html">Sobre nós</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="eventos.html">Eventos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="mapas.html">Mapas</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="servicos.html">Serviços</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="trabalheconosco.html">Trabalhe Conosco</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</nav>
+</header>
 
-        <div class="conteudo">
-            <section>
-                <h2>Locais</h2>
-                <div id="lista-locais"></div>
-                <div id="detalhes"></div>
-            </section>
+    <main class="mapas-principal">
+        <h1 class="mapas-oculto">Mapa cultural</h1>
 
-            <section>
-                <h2>Mapa esquemático</h2>
-                <p>Posições ilustrativas, não use para navegação.</p>
-                <div id="mapa" aria-label="Mapa esquemático dos locais"></div>
-            </section>
-        </div>
+        <aside class="mapas-lateral" aria-label="Lista de locais">
+            <div class="mapas-campo">
+                <i class="bi bi-search" aria-hidden="true"></i>
+                <input id="pesquisa" type="search" placeholder="Buscar no mapa" aria-label="Buscar no mapa">
+            </div>
+
+            <div class="mapas-abas" role="group" aria-label="Filtrar locais">
+                <button id="aba-salvos" type="button" aria-pressed="false">Salvos</button>
+                <button id="aba-explorar" type="button" aria-pressed="true" class="ativa">Explorar</button>
+            </div>
+
+            <p id="mensagem" role="status">Carregando locais...</p>
+            <div id="lista-locais"></div>
+        </aside>
+
+        <section class="mapas-area" aria-label="Mapa">
+            <div id="mapa" role="application" aria-label="Mapa interativo dos locais em Belo Horizonte"></div>
+
+            <div id="detalhes" hidden></div>
+
+            <div class="mapas-controles">
+                <button id="btn-centralizar" type="button" class="mapas-solo" aria-label="Centralizar mapa" title="Centralizar mapa">
+                    <i class="bi bi-bullseye"></i>
+                </button>
+                <div class="mapas-zoom">
+                    <button id="btn-zoom-mais" type="button" aria-label="Aumentar zoom">+</button>
+                    <button id="btn-zoom-menos" type="button" aria-label="Diminuir zoom">−</button>
+                </div>
+            </div>
+
+            <button id="btn-ajuda" type="button" class="mapas-ajuda" aria-label="Ajuda" aria-expanded="false" aria-controls="ajuda">?</button>
+            <div id="ajuda" hidden>
+                <p>Clique em um marcador ou em um local da lista para ver os detalhes.
+                   Use o ícone de marcador para salvar um local.</p>
+                <p>Os marcadores indicam posições aproximadas.</p>
+            </div>
+        </section>
     </main>
+
+    <footer class="mapas-rodape">
+        © 2026 SIGNALS. Todos os direitos reservados.
+    </footer>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+
+    <script src="../codigosjavascript/mapas.js" defer></script>
 </body>
 </html>
