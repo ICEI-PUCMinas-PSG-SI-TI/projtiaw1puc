@@ -1,8 +1,11 @@
+
 * {
     box-sizing: border-box;
 }
-*{
-     font-family: "Times New Roman", Times, serif;
+
+* {
+    font-family: "Times New Roman", Times, serif;
+}
 
 body {
     margin: 0;
@@ -161,7 +164,8 @@ button:hover {
     font-weight: bold;
 }
 
-.modal {
+/* MODAL DE CONTRATAÇÃO */
+.modal-contratacao {
     position: fixed;
     inset: 0;
     background: rgba(0, 0, 0, .6);
@@ -170,10 +174,10 @@ button:hover {
     align-items: center;
     padding: 20px;
     overflow-y: auto;
-    z-index: 10;
+    z-index: 1050;
 }
 
-.modal[hidden] {
+.modal-contratacao[hidden] {
     display: none;
 }
 
@@ -203,9 +207,7 @@ button:hover {
     padding: 3px 8px;
 }
 
-
 @media (max-width: 750px) {
-
     .servicos-destaque {
         grid-template-columns: 1fr;
     }
@@ -217,16 +219,16 @@ button:hover {
     .caixa {
         padding: 18px;
     }
-
 }
-.rodape{
+
+.rodape {
     display: flex;
-    flex-direction:column;
+    flex-direction: column;
     font-family: "Times New Roman", Times, serif;
     background-color: rgb(6, 18, 103);
 }
-.tituloprincipal{
+
+.tituloprincipal {
     text-align: center;
     font-family: "Times New Roman", Times, serif;
-}
 }

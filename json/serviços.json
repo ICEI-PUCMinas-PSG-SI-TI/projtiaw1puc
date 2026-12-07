@@ -31,6 +31,18 @@
       "descricao": "Telas visuais",
       "status": "Pendente",
       "id": "2Xx3ZpRHGow"
+    },
+    {
+      "nome": "Giulia",
+      "descricao": "...",
+      "status": "Pendente",
+      "id": "A9BLiKXdL0s"
+    },
+    {
+      "nome": "Fátima",
+      "descricao": "Gostaria de um serviço de intérprete para um evento pessoal",
+      "status": "Pendente",
+      "id": "8xXKSnTDT6k"
     }
   ],
   "solicitacoes": [
@@ -60,6 +72,15 @@
       "telefone": "dd",
       "status": "Recebida",
       "id": "uNiRqAPNB_o"
+    },
+    {
+      "servicoId": "1",
+      "servico": "Intérprete de Libras",
+      "nome": "Fátima",
+      "email": "Fatima@gmail.com",
+      "telefone": "31 9999-9999",
+      "status": "Recebida",
+      "id": "wfMgSCs16NI"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
