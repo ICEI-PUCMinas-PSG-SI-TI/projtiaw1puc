@@ -10,23 +10,43 @@
     });
   }
 });
+
 const typeWriter = document.getElementById('typewriter-text');
 const text = 'Sobre a aplicação SIGNALS';
 typeWriter.innerHTML = text;
 typeWriter.style.setProperty('--characters', text.length);
 
-/*
-const elementosAnimados = document.querySelectorAll(".fade-subindo, .sobre");
-const observer = new IntersectionObserver (
-  (entries) =>  {
-    entries.forEach((entry) =>{
-      if (entry.isIntersecting){
-        entry.target.classList.add("visivel");
-        observer.unobserve(entry.target);
-      }
-    });
-  },
-  {threshold: 0.15}
-);
- elementos.forEach((el) => observer.observe(el));
- */
+const observerCallback = (entries) => {
+  entries.forEach(entry =>{
+    if(entry.isIntersecting) {
+      entry.target.classList.add('visivel');
+      observer.unobserve(entry.target);
+    }
+  });
+};
+
+const options ={
+  rootMargin: '0px',
+  threshold: 0.01
+};
+
+const observer = new IntersectionObserver(observerCallback, options);
+document.querySelectorAll('.text .sobre').forEach((el) => {
+  observer.observe(el);
+})
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

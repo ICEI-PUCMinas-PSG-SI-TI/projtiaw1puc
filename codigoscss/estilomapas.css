@@ -1,7 +1,6 @@
 * {
     box-sizing: border-box;
 }
-
 :root {
     --azul-escuro: rgb(6, 18, 103);
     --azul: #2563a8;
@@ -9,7 +8,6 @@
     --borda: #9aa8bd;
     --cinza-mapa: #e5e3df;
 }
-
 body {
     width: 100%;
     max-width: none;
@@ -20,22 +18,18 @@ body {
     color: #222;
     font-family: Arial, sans-serif;
 }
-
 header {
     flex-shrink: 0;
     border-bottom: 1px solid #ccc;
 }
-
 #offcanvasDarkNavbar {
     background-color: var(--azul-escuro) !important;
 }
-
 .mapas-principal {
     flex: 1 1 auto;
     display: flex;
     min-height: 480px;
 }
-
 .mapas-oculto {
     position: absolute;
     width: 1px;
@@ -47,8 +41,8 @@ header {
     white-space: nowrap;
     border: 0;
 }
-
 .mapas-lateral {
+    font-family:"Times New Roman", Times, serif;
     width: 320px;
     flex-shrink: 0;
     padding: 14px;
@@ -56,7 +50,6 @@ header {
     background: white;
     border-right: 2px solid var(--borda);
 }
-
 .mapas-campo {
     display: flex;
     align-items: center;
@@ -65,27 +58,22 @@ header {
     border: 2px solid var(--borda);
     border-radius: 8px;
 }
-
 .mapas-campo input {
     flex: 1;
     min-width: 0;
     border: none;
 }
-
 .mapas-campo input:focus {
     outline: none;
 }
-
 .mapas-campo:focus-within {
     outline: 3px solid var(--azul-claro);
 }
-
 .mapas-abas {
     display: flex;
     gap: 8px;
     margin: 12px 0;
 }
-
 .mapas-abas button {
     padding: 4px 16px;
     background: white;
@@ -93,18 +81,15 @@ header {
     border-radius: 8px;
     cursor: pointer;
 }
-
 .mapas-abas button.ativa {
     color: white;
     background: var(--azul-escuro);
 }
-
 #mensagem {
     margin: 0 0 10px;
     font-size: 0.9rem;
     color: #444;
 }
-
 .cartao {
     display: flex;
     align-items: center;
@@ -115,12 +100,10 @@ header {
     border: 2px solid var(--borda);
     border-radius: 16px;
 }
-
 .cartao.selecionado {
     background: #e8f0fb;
     border-color: var(--azul);
 }
-
 .cartao-corpo {
     flex: 1;
     display: flex;
@@ -133,7 +116,6 @@ header {
     border: none;
     cursor: pointer;
 }
-
 .cartao-foto {
     flex-shrink: 0;
     display: flex;
@@ -147,22 +129,18 @@ header {
     border: 2px solid var(--borda);
     border-radius: 12px;
 }
-
 .cartao-texto {
     display: flex;
     flex-direction: column;
     min-width: 0;
 }
-
 .cartao-texto strong {
     overflow-wrap: anywhere;
 }
-
 .cartao-texto span {
     font-size: 0.9rem;
     color: #444;
 }
-
 .cartao-salvar {
     padding: 4px;
     color: var(--azul-escuro);
@@ -171,7 +149,6 @@ header {
     border: none;
     cursor: pointer;
 }
-
 .mapas-area {
     position: relative;
     flex: 1;
@@ -179,13 +156,11 @@ header {
     overflow: hidden;
     background: var(--cinza-mapa);
 }
-
 #mapa {
     position: absolute;
     inset: 0;
     background: #e5e3df;
 }
-
 .mapas-controles {
     position: absolute;
     z-index: 1000;
@@ -195,7 +170,6 @@ header {
     flex-direction: column;
     gap: 14px;
 }
-
 .mapas-controles button {
     width: 44px;
     height: 44px;
@@ -206,30 +180,24 @@ header {
     border: 2px solid var(--borda);
     cursor: pointer;
 }
-
 .mapas-solo {
     border-radius: 10px;
 }
-
 .mapas-zoom {
     display: flex;
     flex-direction: column;
 }
-
 .mapas-zoom button:first-child {
     border-radius: 8px 8px 0 0;
 }
-
 .mapas-zoom button:last-child {
     margin-top: -2px;
     border-radius: 0 0 8px 8px;
 }
-
 .mapas-controles button:disabled {
     color: #aaa;
     cursor: not-allowed;
 }
-
 .mapas-ajuda {
     position: absolute;
     z-index: 1000;
@@ -243,7 +211,6 @@ header {
     border-radius: 50%;
     cursor: pointer;
 }
-
 #ajuda {
     position: absolute;
     z-index: 1000;
@@ -256,15 +223,12 @@ header {
     border: 2px solid var(--borda);
     border-radius: 12px;
 }
-
 #ajuda p {
     margin: 0 0 6px;
 }
-
 #ajuda p:last-child {
     margin: 0;
 }
-
 #detalhes {
     position: absolute;
     z-index: 1000;
@@ -277,22 +241,18 @@ header {
     border-radius: 14px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
-
 #detalhes[hidden],
 #ajuda[hidden] {
     display: none;
 }
-
 #detalhes h3 {
     margin: 0 28px 6px 0;
     font-size: 1.2rem;
     color: var(--azul-escuro);
 }
-
 #detalhes p {
     margin: 0 0 4px;
 }
-
 .detalhes-fechar {
     position: absolute;
     top: 6px;
@@ -302,7 +262,6 @@ header {
     border: none;
     cursor: pointer;
 }
-
 .mapas-rodape {
     flex-shrink: 0;
     padding: 10px 24px;
@@ -310,42 +269,35 @@ header {
     font-size: 1.1rem;
     background: var(--azul-escuro);
     border-top: 2px solid var(--borda);
+    font-family: "Times New Roman", Times, serif;
 }
-
 @media (max-width: 800px) {
     body {
         display: block;
     }
-
     .mapas-principal {
         flex-direction: column;
         min-height: 0;
     }
-
     .mapas-lateral {
         width: 100%;
         max-height: 320px;
         border-right: 0;
         border-bottom: 2px solid var(--borda);
     }
-
     .mapas-area {
         min-height: 420px;
     }
-
     .mapas-controles {
         right: 14px;
     }
-
     .mapas-ajuda {
         right: 14px;
     }
-
     #ajuda {
         right: 64px;
         max-width: calc(100% - 78px);
     }
-
     #detalhes {
         left: 10px;
         bottom: 10px;

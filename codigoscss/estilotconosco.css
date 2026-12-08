@@ -127,4 +127,28 @@ main {
     text-align: center;
     font-family: "Times New Roman", Times, serif;
 }
+.bg-signals {
+      background-color: rgb(6, 18, 103);
+    }
+    .btn-signals {
+      background-color: rgb(6, 18, 103);
+      color: #ffffff;
+      border-color: rgb(6, 18, 103);
+    }
+    .btn-signals:hover,
+    .btn-signals:focus {
+      background-color: rgb(3, 11, 71);
+      color: #ffffff;
+      border-color: rgb(3, 11, 71);
+    }
+    .rodape-link:hover {
+     
+    }
+    .logo-abaixo{
+    display: flex;
+  align-items: flex-end; 
+  justify-content: flex-start; 
+  gap: 20px;
+  padding: 20px;
+}
 }

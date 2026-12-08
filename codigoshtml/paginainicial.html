@@ -32,72 +32,96 @@
     <h2 style="color: #ffffff;" class="ms-5 ps-4 m-0">SIGNALS</h2>
     </div>
   </div>
-
-   <div class="dropdown position-absolute top-50 translate-middle-y" style="right: 300px;">
-    <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" 
-    style="background-color:rgb(6, 18, 103)">
-    <ul class="dropdown-menu">
-      <li><a class="dropdown-item" href="#">Eventos</a></li>
-      <li><a class="dropdown-item" href="#">Notícias</a></li>
-      <li><hr class="dropdown-divider"></li>
-    </ul>
-    </button>
-  </div>
-
   <input type="text" placeholder="Pesquisar..." class="form-control me-2 position-absolute top-50 
   translate-middle-y" style="right: 60px; width: 230px;">
-  <nav  class="navbar navbar-dark position-absolute top-0 end-0 m-2" >
+  <nav class="navbar navbar-dark position-absolute top-0 end-0 m-2">
   <div class="container-fluid p-0">
-    <button class="navbar-toggler" 
-    type="button" data-bs-toggle="offcanvas" 
-    data-bs-target="#offcanvasDarkNavbar" 
-    aria-controls="offcanvasDarkNavbar" 
+    <button class="navbar-toggler"
+    type="button" data-bs-toggle="offcanvas"
+    data-bs-target="#offcanvasDarkNavbar"
+    aria-controls="offcanvasDarkNavbar"
     aria-label="Toggle navigation"
     >
       <span class="navbar-toggler-icon"></span>
     </button>
-    <div class="offcanvas offcanvas-end text-bg-dark" 
-    tabindex="-1" 
-    id="offcanvasDarkNavbar" 
-    aria-labelledby="offcanvasDarkNavbarLabel" 
+    <div class="offcanvas offcanvas-end text-bg-dark"
+    tabindex="-1"
+    id="offcanvasDarkNavbar"
+    aria-labelledby="offcanvasDarkNavbarLabel"
     style="background-color: rgb(6, 18, 103);"
        >
       <div class="offcanvas-header">
-        <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">Menu de navegação</h5>
-        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        <h5 class="offcanvas-title"  
+        id="offcanvasDarkNavbarLabel" class="underline-branco"> 
+        <span class="underline-branco">Menu de navegação
+        </span>
+      </h5>
+        <button type="button" class="btn-close btn-close-white" 
+        data-bs-dismiss="offcanvas" 
+        aria-label="Close"></button>
       </div>
       <div class="offcanvas-body">
         <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
-          <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="#">Página inicial</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#">Link</a>
-          </li>
-          <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              Mais opções...
+          <li class="nav-item" >
+            <a class="nav-link" href="paginainicial.html">
+              <h5>
+                <span class="underline-branco">
+              Página inicial
+              </span>
+              </h5>
             </a>
-            <ul class="dropdown-menu dropdown-menu-dark">
-              <li><a class="dropdown-item" href="#">Dúvidas sobre serviços</a></li>
-              <li><a class="dropdown-item" href="#">Dúvidas sobre navegar em eventos</a></li>
-              <li>
-                <hr class="dropdown-divider">
-              </li>
-              <li><a class="dropdown-item" href="#">Casos de sucesso</a></li>
-            </ul>
+          </li>
+          <li class="nav-item" >
+            <a class="nav-link" href="sobrenos.html">
+              <h5>
+                <span class="underline-branco">
+              Sobre nós
+              </span>
+              </h5>
+            </a>
+          </li>
+          <li class="nav-item" >
+            <a class="nav-link" href="eventos.html">
+              <h5>
+                <span class="underline-branco">
+              Eventos
+              </span>
+              </h5>
+            </a>
+          </li>
+          <li class="nav-item" >
+            <a class="nav-link active" aria-current="page" 
+            href="mapas.html">
+            <h5>
+              <span class="underline-branco">
+            Mapas
+            </span>
+            </h5>
+          </a>
+          </li>
+          <li class="nav-item" >
+            <a class="nav-link" href="servicos.html">
+              <h5>
+                <span class="underline-branco">
+              Serviços
+              </span>
+              </h5>
+            </a>
+          </li>
+          <li class="nav-item" >
+            <a class="nav-link" href="trabalheconosco.html">
+              <h5>
+                <span class="underline-branco">
+              Trabalhe Conosco
+              </span>
+              </h5>
+            </a>
           </li>
         </ul>
-        <form class="d-flex mt-3" role="search">
-          <input class="form-control me-2" type="search" placeholder="Pesquise algo aqui" aria-label="Search"/>
-          <button class="btn btn-success" type="submit" style="background-color: rgb(3, 11, 71);">Pesquisar</button>
-        </form>
       </div>
     </div>
   </div>
 </nav>
- 
-
 </header>
   <main class="flex-grow-1 container my-4">
    <nav class="d-flex justify-content-center align-items-center gap-4 py-3">
@@ -109,9 +133,7 @@
        border-radius: 5px;  
        box-shadow:0 4px 12px rgba(0, 0, 0, 0.3); " >
         <a href="eventos.html" class="text-decoration-none text-dark fw-bold fs-5">
-          <h2 style="font-family: Times New Roman", Times, serif;
-          onmouseover="this.style.color='white';" 
-          onmouseout= "this.style.color='black';">
+          <h2 class="texto-navegacao">
           Eventos
         </h2>
       </a>
@@ -122,9 +144,7 @@
        border: none; border-radius: 5px;  
        box-shadow:0 4px 12px rgba(0, 0, 0, 0.3);">
        <a href="servicos.html" class="text-decoration-none text-dark fw-bold fs-5">
-        <h2 style="font-family: Times New Roman", Times, serif;
-        onmouseover="this.style.color='white';" 
-        onmouseout= "this.style.color='black';">
+        <h2 class="texto-navegacao">
         Serviços
       </h2>
     </a>
@@ -135,9 +155,7 @@
        border: none; border-radius: 5px;  
        box-shadow:0 4px 12px rgba(0, 0, 0, 0.3);" >
        <a href="mapas.html" class="text-decoration-none text-dark fw-bold fs-5">
-        <h2 style="font-family: Times New Roman", Times, serif; 
-        onmouseover="this.style.color='white';" 
-        onmouseout= "this.style.color='black';">
+        <h2 class="texto-navegacao">
         Mapas
       </h2>
     </a>
@@ -148,33 +166,20 @@
        border: none; border-radius: 5px;  
        box-shadow:0 4px 12px rgba(0, 0, 0, 0.3);">
        <a href="trabalheconosco.html" class="text-decoration-none text-dark fw-bold fs-5">
-        <h2 style="font-family: Times New Roman", Times, serif;
-        onmouseover="this.style.color='white';" 
-        onmouseout= "this.style.color='black';">
+        <h2 class="texto-navegacao">
         Trabalhe Conosco
-      </h2>
-    </a>
-  </button>
-       <button class="button-grow"
-       style="
-       background-color: rgb(6, 18, 103);
-       border: none; border-radius: 5px;  
-       box-shadow:0 4px 12px rgba(0, 0, 0, 0.3);" >
-       <a href="contato.html" class="text-decoration-none text-dark fw-bold fs-5">
-        <h2 style="font-family: Times New Roman", Times, serif;
-        onmouseover="this.style.color='white';" 
-        onmouseout= "this.style.color='black';">
-        Contato
       </h2>
     </a>
   </button>
     </div>
    </nav>
    <hr>
-   <h1 style="font-family:Times New Roman, Times, serif;">Seja bem vindo(a) ao SIGNALS!</h1>
+   <h1 style="font-family:Times New Roman, Times, serif;">Seja bem vindo(a) ao 
+    <span class="hover-underline-animation">SIGNALS!</span></h1>
     </main>
 <main class="flex-grow-1 container my-4">
-  <h2 style="font-family:Times New Roman, Times, serif;">Eventos recentes</h2>
+  <h2 style="font-family:Times New Roman, Times, serif;">
+     <span class="hover-underline-animation">Eventos recentes</span></h2>
   <div class="row g-4">
     <div class="col-12 col-md-7">
       <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
@@ -182,7 +187,8 @@
           <div class="carousel-item active">
             <a href="https://www.otempo.com.br/entretenimento/2026/7/3/ii-festival-mineiro-de-arte-surda-reune-teatro-slam-e-debates-no-ccbb-bh">
             <div class="imagens-car">
-              <img src="../img/evento1.jpg" class="d-block w-100" alt="Primeira imagem de eventos" style=" border-radius: 20px;">
+              <img src="../img/evento1.jpg" class="d-block w-100" alt="Primeira imagem de eventos" style=" 
+                border-radius: 20px;">
               </div>
             <div class="carousel-caption d-none d-md-block">
               <h5>Cena do espetáculo 'Corpo Preto Surdo: Nós Estamos Aqui', do
@@ -195,7 +201,8 @@
           <div class="carousel-item">
            <a href="https://www.mostralais.com.br">
             <div class="imagens-car">
-              <img src="../img/evento2.jpg" class="d-block w-100" alt="Segunda imagem de eventos" style=" border-radius: 20px;">
+              <img src="../img/evento2.jpg" class="d-block w-100" alt="Segunda imagem de eventos" style=" 
+                border-radius: 20px;">
             </div>
              <div class="carousel-caption d-none d-md-block">
               <h5>
@@ -207,25 +214,29 @@
           </div>
           <div class="carousel-item">
           <a href="">
-            <img src="../img/evento3.jpeg" class="d-block w-100" alt="Terceira imagem de eventos" style=" border-radius: 20px;">
+            <img src="../img/evento3.jpeg" class="d-block w-100" alt="Terceira imagem de eventos" style=" 
+              border-radius: 20px;">
           <div class="carousel-caption d-none d-md-block">
-
              </div>
           </div>
           </a>
         </div>
-        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" 
+        data-bs-slide="prev">
           <span class="carousel-control-prev-icon" aria-hidden="true"></span>
           <span class="visually-hidden">Previous</span>
         </button>
-        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" 
+        data-bs-slide="next">
           <span class="carousel-control-next-icon" aria-hidden="true"></span>
           <span class="visually-hidden">Next</span>
         </button>
       </div>
     </div>
     <div class="col-12 col-md-5">
-      <h3 class="mb-3" style="font-family:Times New Roman, Times, serif;">Notícias recentes</h3>
+      <h3 class="mb-3" style="font-family:Times New Roman, Times, serif;">
+         <span class="hover-underline-animation">Notícias recentes</span>
+      </h3>
       <div class="card p-3 mb-3">
         <p class="m-0">Espaço para a primeira notícia...</p>
       </div>

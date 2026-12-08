@@ -32,52 +32,90 @@
     <h2 style="color: #ffffff;" class="ms-5 ps-4 m-0">SIGNALS</h2>
     </div>
   </div>
-  <nav  class="navbar navbar-dark position-absolute top-0 end-0 m-2" >
+ <nav class="navbar navbar-dark position-absolute top-0 end-0 m-2">
   <div class="container-fluid p-0">
-    <button class="navbar-toggler" 
-    type="button" data-bs-toggle="offcanvas" 
-    data-bs-target="#offcanvasDarkNavbar" 
-    aria-controls="offcanvasDarkNavbar" 
+    <button class="navbar-toggler"
+    type="button" data-bs-toggle="offcanvas"
+    data-bs-target="#offcanvasDarkNavbar"
+    aria-controls="offcanvasDarkNavbar"
     aria-label="Toggle navigation"
     >
       <span class="navbar-toggler-icon"></span>
     </button>
-    <div class="offcanvas offcanvas-end text-bg-dark" 
-    tabindex="-1" 
-    id="offcanvasDarkNavbar" 
-    aria-labelledby="offcanvasDarkNavbarLabel" 
+    <div class="offcanvas offcanvas-end text-bg-dark"
+    tabindex="-1"
+    id="offcanvasDarkNavbar"
+    aria-labelledby="offcanvasDarkNavbarLabel"
     style="background-color: rgb(6, 18, 103);"
        >
       <div class="offcanvas-header">
-        <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">Menu de navegação</h5>
-        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        <h5 class="offcanvas-title"  
+        id="offcanvasDarkNavbarLabel" class="underline-branco"> 
+        <span class="underline-branco">Menu de navegação
+        </span>
+      </h5>
+        <button type="button" class="btn-close btn-close-white" 
+        data-bs-dismiss="offcanvas" 
+        aria-label="Close"></button>
       </div>
       <div class="offcanvas-body">
         <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
-          <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="#">Página inicial</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#">Link</a>
-          </li>
-          <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              Mais opções...
+          <li class="nav-item" >
+            <a class="nav-link" href="paginainicial.html">
+              <h5>
+                <span class="underline-branco">
+              Página inicial
+              </span>
+              </h5>
             </a>
-            <ul class="dropdown-menu dropdown-menu-dark">
-              <li><a class="dropdown-item" href="#">Dúvidas sobre serviços</a></li>
-              <li><a class="dropdown-item" href="#">Dúvidas sobre navegar em eventos</a></li>
-              <li>
-                <hr class="dropdown-divider">
-              </li>
-              <li><a class="dropdown-item" href="#">Casos de sucesso</a></li>
-            </ul>
+          </li>
+          <li class="nav-item" >
+            <a class="nav-link" href="sobrenos.html">
+              <h5>
+                <span class="underline-branco">
+              Sobre nós
+              </span>
+              </h5>
+            </a>
+          </li>
+          <li class="nav-item" >
+            <a class="nav-link" href="eventos.html">
+              <h5>
+                <span class="underline-branco">
+              Eventos
+              </span>
+              </h5>
+            </a>
+          </li>
+          <li class="nav-item" >
+            <a class="nav-link active" aria-current="page" 
+            href="mapas.html">
+            <h5>
+              <span class="underline-branco">
+            Mapas
+            </span>
+            </h5>
+          </a>
+          </li>
+          <li class="nav-item" >
+            <a class="nav-link" href="servicos.html">
+              <h5>
+                <span class="underline-branco">
+              Serviços
+              </span>
+              </h5>
+            </a>
+          </li>
+          <li class="nav-item" >
+            <a class="nav-link" href="trabalheconosco.html">
+              <h5>
+                <span class="underline-branco">
+              Trabalhe Conosco
+              </span>
+              </h5>
+            </a>
           </li>
         </ul>
-        <form class="d-flex mt-3" role="search">
-          <input class="form-control me-2" type="search" placeholder="Pesquise algo aqui" aria-label="Search"/>
-          <button class="btn btn-success" type="submit" style="background-color: rgb(3, 11, 71);">Pesquisar</button>
-        </form>
       </div>
     </div>
   </div>
