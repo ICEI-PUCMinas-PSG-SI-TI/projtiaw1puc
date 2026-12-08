@@ -7,7 +7,7 @@ const modal = document.getElementById("modalDetalhes");
 
 let servicos = [];
 
-// ELEMENTOS DA NOVA FUNCIONALIDADE
+// ELEMENTOS DA PESQUISA E DOS FILTROS
 const campoPesquisa = document.getElementById("pesquisaServico");
 const campoCategoria = document.getElementById("filtroCategoria");
 const textoResultado = document.getElementById("resultadoPesquisa");
@@ -48,7 +48,6 @@ function filtrarServicos() {
     let quantidadeEncontrada = 0;
 
     cards.forEach(function (card) {
-
         const botao = card.querySelector(".botaoContratar");
         const idServico = botao.dataset.id;
 
@@ -119,7 +118,8 @@ async function carregarServicos() {
         filtrarServicos();
 
         // ATIVAR BOTÕES DE CONTRATAÇÃO
-        const botoesContratar = document.querySelectorAll(".botaoContratar");
+        const botoesContratar =
+            document.querySelectorAll(".botaoContratar");
 
         botoesContratar.forEach(function (botao) {
             botao.addEventListener("click", function () {
@@ -129,6 +129,7 @@ async function carregarServicos() {
 
     } catch (erro) {
         alert("Não foi possível carregar os serviços. Verifique se o JSON Server está ligado.");
+        console.error(erro);
     }
 }
 
@@ -175,19 +176,27 @@ async function enviarSolicitacao(evento) {
 
     const solicitacao = {
         servicoId: document.getElementById("idSolicitado").value,
-        servico: document.getElementById("servicoEscolhido").textContent.replace("Serviço escolhido: ", ""),
+
+        servico: document.getElementById("servicoEscolhido")
+            .textContent.replace("Serviço escolhido: ", ""),
+
         nome: document.getElementById("nomeSolicitante").value.trim(),
+
         email: document.getElementById("emailSolicitante").value.trim(),
+
         telefone: document.getElementById("telefoneSolicitante").value.trim(),
+
         status: "Recebida"
     };
 
     try {
         const resposta = await fetch(API + "/solicitacoes", {
             method: "POST",
+
             headers: {
                 "Content-Type": "application/json"
             },
+
             body: JSON.stringify(solicitacao)
         });
 
@@ -203,6 +212,8 @@ async function enviarSolicitacao(evento) {
     } catch (erro) {
         document.getElementById("mensagemSolicitacao").textContent =
             "Não foi possível enviar a solicitação. Verifique se o JSON Server está ligado.";
+
+        console.error(erro);
     }
 }
 
@@ -213,16 +224,20 @@ async function enviarSugestao(evento) {
 
     const sugestao = {
         nome: document.getElementById("nomeSugestao").value.trim(),
+
         descricao: document.getElementById("descricaoSugestao").value.trim(),
+
         status: "Pendente"
     };
 
     try {
         const resposta = await fetch(API + "/sugestoes", {
             method: "POST",
+
             headers: {
                 "Content-Type": "application/json"
             },
+
             body: JSON.stringify(sugestao)
         });
 
@@ -238,6 +253,8 @@ async function enviarSugestao(evento) {
     } catch (erro) {
         document.getElementById("mensagemSugestao").textContent =
             "Não foi possível enviar sua sugestão. Verifique se o JSON Server está ligado.";
+
+        console.error(erro);
     }
 }
 

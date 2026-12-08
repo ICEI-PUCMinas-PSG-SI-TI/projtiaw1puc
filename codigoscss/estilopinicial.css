@@ -128,3 +128,12 @@ h2{
 .button-grow:hover {
   transform: scale(1.1);
 }
+.carousel-caption {
+ font-family: "Times New Roman", Times, serif;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  border-radius: 30px;
+}
+.d-block w-100{
+  box-shadow:0 25px 12px rgba(0, 0, 0, 0.3);
+}

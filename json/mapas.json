@@ -6,8 +6,8 @@
       "bairro": "Savassi",
       "cidade": "Belo Horizonte",
       "recursosAcessibilidade": [],
-      "posicaoX": 20,
-      "posicaoY": 25
+      "latitude": -19.93194,
+      "longitude": -43.93797
     },
     {
       "id": 2,
@@ -15,8 +15,8 @@
       "bairro": "Centro",
       "cidade": "Belo Horizonte",
       "recursosAcessibilidade": [],
-      "posicaoX": 60,
-      "posicaoY": 40
+      "latitude": -19.92303,
+      "longitude": -43.93531
     },
     {
       "id": 3,
@@ -24,8 +24,8 @@
       "bairro": "Centro",
       "cidade": "Belo Horizonte",
       "recursosAcessibilidade": [],
-      "posicaoX": 40,
-      "posicaoY": 70
+      "latitude": -19.9242,
+      "longitude": -43.94556
     }
   ]
 }

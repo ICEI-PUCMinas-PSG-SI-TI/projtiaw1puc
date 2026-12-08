@@ -9,7 +9,7 @@ Nosso projeto é desenvolvido com tecnologias front-end. É necessário ter o Gi
 
 # DIVISÕES DE TAREFAS
 
-Alicia Torres - Página de Mapas e Notícias 
+Alicia Torres - Página de Mapas
 Giulia Hellen - Página de Serviços
 Isadora Abreu - Página inicial, interligando todas as outras páginas e seção Sobre Nós
 Thaís Maximiano - Página de Eventos
