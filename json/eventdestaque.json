@@ -1,47 +1,25 @@
 {
-
-    "eventos acontecendo agora": [
+    "eventos": [
         {
        "id": "1",
-       "titulo": "Primeiro evento", 
-       "descricao": "Descrição do primeiro evento",
-       "imagem do carrossel": "Imagem do primeiro evento"
+       "titulo": "Espetáculo Corpo Preto Surdo", 
+       "descricao": "Cena do espetáculo 'Corpo Preto Surdo: Nós Estamos Aqui', do II Festival Mineiro de Arte Surda. Foto: Pablo Bernardes/Divulgação.",
+       "imagemcarrossel": "../img/evento1.jpg",
+       "link": "https://www.otempo.com.br/entretenimento/2026/7/3/ii-festival-mineiro-de-arte-surda-reune-teatro-slam-e-debates-no-ccbb-bh"
         },
         {
        "id": "2",
-       "titulo": "Segundo evento", 
-       "descricao": "Descrição do segundo evento",
-       "imagem do carrossel": "Imagem do segundo evento"
+       "titulo": "Documentário “O Marco que Querem nos Impor” ", 
+       "descricao": "Foto: Documentário “O Marco que Querem nos Impor”, um dos curtas disponíveis na programação de dezembro da mostra LAIS no Cine Santa Tereza em Belo Horizonte. ",
+       "imagemcarrossel": "../img/evento2.jpg",
+       "link": "https://www.mostralais.com.br"
         },
         {
        "id": "3",
-       "titulo": "Terceiro evento", 
-       "descricao": "Descrição do terceiro evento",
-       "imagem do carrossel": "Imagem do terceiro evento"
+       "titulo": "Espetáculo Baixa Sociedade", 
+       "descricao": "Espetáculo Baixa Sociedade, exibido no Centro Cultural Unimed-BH Minas, em 10 e 11 de setembro de 2026. Foto: Leo Aversa",
+       "imagemcarrossel": "../img/evento3.jpg",
+       "link":"https://acessabh.com.br/baixa-sociedade-pedro-neschling/"
         }
     ]
-
-
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

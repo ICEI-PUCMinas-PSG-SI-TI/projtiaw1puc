@@ -33,6 +33,7 @@ h2{
 .imagemcabec{
     width: 60px;
     justify-content: start;
+     border-radius: 15px;
 }
 .navegacoes{
     display: inline-block;
@@ -76,13 +77,6 @@ h2{
 .navbar-brand:hover .imagemcabec{
     scale: 1.15;
     rotate: -8deg;
-}
-.logo-abaixo{
-    display: flex;
-  align-items: flex-end; 
-  justify-content: flex-start; 
-  gap: 20px;
-  padding: 20px;
 }
 .typewriter-effect {
   display: flex;
@@ -131,13 +125,9 @@ h2{
 .carousel-caption {
  font-family: "Times New Roman", Times, serif;
   background-color: rgba(0, 0, 0, 0.5);
-  padding: 10px;
+  padding: 1px;
   border-radius: 30px;
 }
-.d-block w-100{
-  box-shadow:0 25px 12px rgba(0, 0, 0, 0.3);
-}
-
 @keyframes fadeIn{
   from{
     opacity: 0;
@@ -162,10 +152,16 @@ h2{
   .navegacoescabecalho{
   display: none;
   }
+  .form-control{
+    display: none !important;
+  }
 }
 .bi,.botao-voltar{
+  display: inline-block;
   font-size: 17px;
-  margin-left: 5px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  text-decoration: none;
 }
 .texto-navegacao{
   color: white;
@@ -210,4 +206,27 @@ content: "";
 .underline-branco:hover::after{
   transform: scaleX(1);
   transform-origin: bottom left;
+}
+
+.imagens-car,
+.carousel-caption {
+  transition: transform 0.4s ease-in-out;
+}
+.imagens-car {
+  margin-top: 15px;
+}
+.carousel-item:hover .imagens-car,
+.carousel-item:hover .carousel-caption {
+  transform: translateY(-12px);
+}
+.logo-abaixo img{
+  border-radius: 20px;
+}
+.logo-abaixo{
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  gap: 20px;
+  padding: 20px;
+  overflow: hidden;
 }
