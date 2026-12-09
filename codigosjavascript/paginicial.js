@@ -70,5 +70,4 @@ window.addEventListener("pageshow", () => {
     overlay.classList.remove("ativo");
   }
 });
-
 });
