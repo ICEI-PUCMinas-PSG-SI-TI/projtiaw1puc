@@ -270,3 +270,8 @@ content: "";
 .iframe:hover {
   transform: translateY(-12px);
 }
+.texto-noticia{
+  text-decoration: none;
+  font-family:"Times New Roman", Times, serif;
+}
+
