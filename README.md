@@ -11,7 +11,6 @@ Nosso projeto é desenvolvido com tecnologias front-end. É necessário ter o Gi
 
 Alicia Torres - Página de Mapas
 Giulia Hellen - Página de Serviços
-Isadora Abreu - Página inicial, interligando todas as outras páginas e seção Sobre Nós
+Isadora Abreu - Página inicial, interligando todas as outras páginas
 Thaís Maximiano - Página de Eventos
 Wendell de Freitas - Página Trabalhe Conosco
-
