@@ -207,7 +207,6 @@ content: "";
   transform: scaleX(1);
   transform-origin: bottom left;
 }
-
 .imagens-car,
 .carousel-caption {
   transition: transform 0.4s ease-in-out;
@@ -229,4 +228,45 @@ content: "";
   gap: 20px;
   padding: 20px;
   overflow: hidden;
+}
+.loading-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+.loading-overlay.ativo {
+  display: flex;
+}
+.spinner-circulo {
+  width: 48px;
+  height: 48px;
+  border: 5px solid rgb(6, 18, 103);
+  border-top-color: #ffffff;
+  border-radius: 50%;
+  animation: girar 0.8s linear infinite;
+}
+@keyframes girar {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.iframe {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 16 / 9;
+  margin: 20px auto;
+  border-radius: 16px;
+  overflow: hidden;
+  border: none;
+  transition: transform 0.4s ease-in-out;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.22);
+}
+
+.iframe:hover {
+  transform: translateY(-12px);
 }

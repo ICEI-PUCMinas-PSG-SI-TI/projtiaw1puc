@@ -45,7 +45,7 @@
        >
       <div class="offcanvas-header">
         <h5 class="offcanvas-title"  
-        id="offcanvasDarkNavbarLabel" class="underline-branco"> 
+        id="offcanvasDarkNavbarLabel" class="underline-branco" > 
         <span class="underline-branco">Menu de navegação
         </span>
       </h5>
@@ -56,7 +56,8 @@
       <div class="offcanvas-body">
         <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
           <li class="nav-item" >
-            <a class="nav-link" href="paginainicial.html">
+            <a class="nav-link" href="paginainicial.html" 
+            onclick="irComCarregamento(event, this.href)">
               <h5>
                 <span class="underline-branco">
               Página inicial
@@ -65,7 +66,8 @@
             </a>
           </li>
           <li class="nav-item" >
-            <a class="nav-link" href="sobrenos.html">
+            <a class="nav-link" href="sobrenos.html" 
+            onclick="irComCarregamento(event, this.href)">
               <h5>
                 <span class="underline-branco">
               Sobre nós
@@ -74,7 +76,8 @@
             </a>
           </li>
           <li class="nav-item" >
-            <a class="nav-link" href="eventos.html">
+            <a class="nav-link" href="eventos.html" 
+            onclick="irComCarregamento(event, this.href)">
               <h5>
                 <span class="underline-branco">
               Eventos
@@ -84,7 +87,8 @@
           </li>
           <li class="nav-item" >
             <a class="nav-link active" aria-current="page" 
-            href="mapas.html">
+            href="mapas.html" 
+            onclick="irComCarregamento(event, this.href)">
             <h5>
               <span class="underline-branco">
             Mapas
@@ -93,7 +97,8 @@
           </a>
           </li>
           <li class="nav-item" >
-            <a class="nav-link" href="servicos.html">
+            <a class="nav-link" href="servicos.html" 
+            onclick="irComCarregamento(event, this.href)">
               <h5>
                 <span class="underline-branco">
               Serviços
@@ -102,7 +107,8 @@
             </a>
           </li>
           <li class="nav-item" >
-            <a class="nav-link" href="trabalheconosco.html">
+            <a class="nav-link" href="trabalheconosco.html" 
+            onclick="irComCarregamento(event, this.href)">
               <h5>
                 <span class="underline-branco">
               Trabalhe Conosco
@@ -250,5 +256,6 @@
     new window.VLibras.Widget('https://vlibras.gov.br/app');
 </script>
 <script src="../codigosjavascript/servicos.js"></script>
+ <script src="../codigosjavascript/paginicial.js"></script>
 </body>
 </html>
