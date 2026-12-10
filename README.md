@@ -109,7 +109,7 @@ Pessoas Importantes (Operação e ecossistema): Organizadores de eventos, intér
 
 Pessoas Influenciadoras: Órgãos públicos (como Secretarias de Cultura), influenciadores digitais surdos, associações e coletivos da comunidade surda. 
 
-![MAPA DE STAKEHOLDERS]()
+![MAPA DE STAKEHOLDERS](</img-readme/Captura de tela 2026-12-09 215355.png>)
 
 
                  SiGNALS — Documentação do Projeto (TIAW - PUC Minas) Página 3 de 21
@@ -140,8 +140,7 @@ Contexto e Uso de Tecnologia: Utiliza o aplicativo VLibras no celular em locais 
 
 Objetivos na Plataforma: Obter informações rápidas e adaptabilidade em tempo real sem depender de terceiros ou sofrer infantilização. 
 
-
-
+![PERSONA 1 RAFAELA](</img-readme/Captura de tela 2026-12-09 215458.png>)
 
 
 SiGNALS — Documentação do Projeto (TIAW - PUC Minas) Página 5 de 21
@@ -154,6 +153,7 @@ Contexto e Uso de Tecnologia: Usa celular (WhatsApp, Instagram, YouTube) e noteb
 
 Objetivos na Plataforma: Encontrar eventos culturais, ambientes de estudo e trabalho que ofereçam intérpretes de Libras, legendas e mapas de suporte, garantindo respeito à sua autonomia. 
 
+![PERSONA 2 PEDRO ALVES](</img-readme/Captura de tela 2026-12-09 215534.png>)
                                            
 
 
@@ -167,6 +167,7 @@ Contexto e Uso de Tecnologia: Utiliza celular, notebook, planilhas e redes socia
 
 Objetivos na Plataforma: Encontrar intérpretes de Libras e serviços de acessibilidade confiáveis em um só lugar, sem burocracia, e divulgar antecipadamente os recursos inclusivos ao público. 
 
+![PERSONA 3 MARIANA](</img-readme/Captura de tela 2026-12-09 215553.png>)
 
 
  SiGNALS — Documentação do Projeto (TIAW - PUC Minas) Página 7 de 21
@@ -174,6 +175,8 @@ Objetivos na Plataforma: Encontrar intérpretes de Libras e serviços de acessib
 4. Processo de Product Design
    
 4.1 Histórias de Usuários 
+
+![HISTORIA DE USUARIOS](</img-readme/Captura de tela 2026-12-09 215610.png>)
 
 
                              SiGNALS — Documentação do Projeto (TIAW - PUC Minas) Página 8 de 21
@@ -229,18 +232,17 @@ RNF02: A interface deve ser desenvolvida utilizando tecnologias web padrão (HTM
 
 Fluxo do Usuário: 
 
+![USERFLOW](</img-readme/Captura de tela 2026-12-09 215624.png>)
+
+
 Wireframes: 
 
+![WIREFRAME1](</img-readme/Captura de tela 2026-12-09 215824.png>)
                                          SiGNALS — Documentação do Projeto (TIAW - PUC Minas) Página 10 de 21
+                                         
+![WIREFRAME2](</img-readme/Captura de tela 2026-12-09 215835.png>)
 
-
-
-
-
-
-
-
-
+![WIREFRAME3](</img-readme/Captura de tela 2026-12-09 215846.png>)
 
                                             SiGNALS — Documentação do Projeto (TIAW - PUC Minas) Página 11 de 21
 
@@ -251,20 +253,30 @@ Wireframes:
 
 
          SiGNALS — Documentação do Projeto (TIAW - PUC Minas) Página 12 de 21                         
+![WIREFRAME4](</img-readme/Captura de tela 2026-12-09 215855.png>)
 
+![WIREFRAME5](</img-readme/Captura de tela 2026-12-09 215904.png>)
 
 
 
 
 
                                       SiGNALS — Documentação do Projeto (TIAW - PUC Minas) Página 13 de 21
-            
 
-Protótipo Interativo: https://excalidraw.com/#room=fedf4c147387af4dc874,KOojbxlrjVdccQL8PbRCAA 
+![WIREFRAME6](</img-readme/Captura de tela 2026-12-09 215914.png>)
+![WIREFRAME7](</img-readme/Captura de tela 2026-12-09 215923.png>)
+
+ 
 
 
 
                                         SiGNALS — Documentação do Projeto (TIAW - PUC Minas) Página 14 de 21              
+
+![WIREFRAME8](</img-readme/Captura de tela 2026-12-09 215933.png>)
+![WIREFRAME9](</img-readme/Captura de tela 2026-12-09 215943.png>)
+
+Protótipo Interativo: https://excalidraw.com/#room=fedf4c147387af4dc874,KOojbxlrjVdccQL8PbRCAA
+
 5. Metodologia
    
 5.1 Ferramentas
@@ -317,19 +329,7 @@ FAQ interativo com pesquisa por palavra-chave, exibição de respostas ao clique
                                    SiGNALS — Documentação do Projeto (TIAW - PUC Minas) Page 15 de 21
 5.3 Quadro de Controle de Tarefas (Kanban) 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+![KANBAN](</img-readme/Captura de tela 2026-12-09 220000.png>)
 
                                          SiGNALS — Documentação do Projeto (TIAW - PUC Minas) Page 16 de 21
 6. Solução Implementada 
